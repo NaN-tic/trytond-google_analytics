@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<form>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="country"/>
+    <field name="country"/>
+    <label name="region"/>
+    <field name="region"/>
+    <label name="track"/>
+    <field name="track"/>
+</form>

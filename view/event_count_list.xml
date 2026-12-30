@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="day"/>
+    <field name="event"/>
+    <field name="count"/>
+</tree>

@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="date"/>
+    <field name="property"/>
+    <field name="page" expand="2"/>
+    <field name="clicks"/>
+    <field name="impressions"/>
+    <field name="ctr"/>
+    <field name="position"/>
+</tree>

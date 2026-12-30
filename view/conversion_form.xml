@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<form>
+    <label name="date"/>
+    <field name="date"/>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="generate_lead"/>
+    <field name="generate_lead"/>
+    <label name="request_demo"/>
+    <field name="request_demo"/>
+    <label name="request_erp_guide"/>
+    <field name="request_erp_guide"/>
+    <label name="download_erp_guide"/>
+    <field name="download_erp_guide"/>
+</form>

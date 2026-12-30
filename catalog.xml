@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<tryton>
+    <data>
+        <record model="ir.ui.view" id="event_list">
+            <field name="model">google.analytics.event</field>
+            <field name="type">tree</field>
+            <field name="name">event_list</field>
+        </record>
+        <record model="ir.ui.view" id="event_form">
+            <field name="model">google.analytics.event</field>
+            <field name="type">form</field>
+            <field name="name">event_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_event">
+            <field name="name">Events</field>
+            <field name="res_model">google.analytics.event</field>
+        </record>
+        <menuitem id="menu_event" parent="menu_settings" action="act_event" sequence="30"/>
+        <record model="ir.model.access" id="access_event_base">
+            <field name="model">google.analytics.event</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_event_reader">
+            <field name="model">google.analytics.event</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_event_admin">
+            <field name="model">google.analytics.event</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_event">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.event</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_event">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_event"/>
+        </record>
+        <record model="ir.ui.view" id="market_list">
+            <field name="model">google.analytics.market</field>
+            <field name="type">tree</field>
+            <field name="name">market_list</field>
+        </record>
+        <record model="ir.ui.view" id="market_form">
+            <field name="model">google.analytics.market</field>
+            <field name="type">form</field>
+            <field name="name">market_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_market">
+            <field name="name">Markets</field>
+            <field name="res_model">google.analytics.market</field>
+        </record>
+        <menuitem id="menu_market" parent="menu_settings" action="act_market" sequence="40"/>
+        <record model="ir.model.access" id="access_market_base">
+            <field name="model">google.analytics.market</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_market_reader">
+            <field name="model">google.analytics.market</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_market_admin">
+            <field name="model">google.analytics.market</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_market">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.market</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_market">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_market"/>
+        </record>
+        <record model="ir.ui.view" id="source_list">
+            <field name="model">google.analytics.source</field>
+            <field name="type">tree</field>
+            <field name="name">source_list</field>
+        </record>
+        <record model="ir.ui.view" id="source_form">
+            <field name="model">google.analytics.source</field>
+            <field name="type">form</field>
+            <field name="name">source_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_source">
+            <field name="name">Traffic Sources</field>
+            <field name="res_model">google.analytics.source</field>
+        </record>
+        <menuitem id="menu_source" parent="menu_settings" action="act_source" sequence="50"/>
+        <record model="ir.model.access" id="access_source_base">
+            <field name="model">google.analytics.source</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_source_reader">
+            <field name="model">google.analytics.source</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_source_admin">
+            <field name="model">google.analytics.source</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_source">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.source</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_source">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_source"/>
+        </record>
+        <record model="ir.ui.view" id="domain_list">
+            <field name="model">google.analytics.domain</field>
+            <field name="type">tree</field>
+            <field name="name">domain_list</field>
+        </record>
+        <record model="ir.ui.view" id="domain_form">
+            <field name="model">google.analytics.domain</field>
+            <field name="type">form</field>
+            <field name="name">domain_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_domain">
+            <field name="name">Domains</field>
+            <field name="res_model">google.analytics.domain</field>
+        </record>
+        <menuitem id="menu_domain" parent="menu_settings" action="act_domain" sequence="60"/>
+        <record model="ir.model.access" id="access_domain_base">
+            <field name="model">google.analytics.domain</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_domain_reader">
+            <field name="model">google.analytics.domain</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_domain_admin">
+            <field name="model">google.analytics.domain</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_domain">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.domain</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_domain">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_domain"/>
+        </record>
+        <record model="ir.ui.view" id="event_count_list">
+            <field name="model">google.analytics.event.count</field>
+            <field name="type">tree</field>
+            <field name="name">event_count_list</field>
+        </record>
+        <record model="ir.ui.view" id="event_count_form">
+            <field name="model">google.analytics.event.count</field>
+            <field name="type">form</field>
+            <field name="name">event_count_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_event_count">
+            <field name="name">Daily Events</field>
+            <field name="res_model">google.analytics.event.count</field>
+        </record>
+        <menuitem id="menu_event_count" parent="menu_web" action="act_event_count" sequence="70"/>
+        <record model="ir.model.access" id="access_event_count_base">
+            <field name="model">google.analytics.event.count</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_event_count_reader">
+            <field name="model">google.analytics.event.count</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_event_count_admin">
+            <field name="model">google.analytics.event.count</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_event_count">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.event.count</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_event_count">
+            <field name="domain" eval="[('day.property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_event_count"/>
+        </record>
+    </data>
+</tryton>

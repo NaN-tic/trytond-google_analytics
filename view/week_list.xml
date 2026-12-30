@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="property"/>
+    <field name="start_date"/>
+    <field name="end_date"/>
+    <field name="users"/>
+    <field name="sessions"/>
+    <field name="change"/>
+    <field name="views"/>
+    <field name="ai"/>
+    <field name="leads"/>
+    <field name="search_status"/>
+</tree>

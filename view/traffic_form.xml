@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<form>
+    <label name="day"/>
+    <field name="day"/>
+    <label name="country"/>
+    <field name="country"/>
+    <label name="region"/>
+    <field name="region"/>
+    <label name="channel"/>
+    <field name="channel"/>
+    <label name="source"/>
+    <field name="source"/>
+    <label name="landing"/>
+    <field name="landing"/>
+    <label name="assistant"/>
+    <field name="assistant"/>
+    <label name="sessions"/>
+    <field name="sessions"/>
+</form>

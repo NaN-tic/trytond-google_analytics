@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<form>
+    <label name="name"/>
+    <field name="name"/>
+    <label name="company"/>
+    <field name="company"/>
+    <label name="connection"/>
+    <field name="connection" colspan="3"/>
+    <label name="property_id"/>
+    <field name="property_id"/>
+    <label name="hostname"/>
+    <field name="hostname"/>
+    <label name="search_site"/>
+    <field name="search_site"/>
+    <label name="brand"/>
+    <field name="brand"/>
+    <label name="search_country"/>
+    <field name="search_country"/>
+    <label name="key_status"/>
+    <field name="key_status"/>
+    <label name="active"/>
+    <field name="active"/>
+    <newline/>
+    <label name="date_from"/>
+    <field name="date_from"/>
+    <label name="date_to"/>
+    <field name="date_to"/>
+    <notebook colspan="4">
+        <page name="days">
+            <button name="import_history" colspan="4"/>
+            <label name="daily_status"/>
+            <field name="daily_status"/>
+            <button name="import_days" colspan="2"/>
+            <field name="days" colspan="4" mode="tree,form"/>
+        </page>
+        <page name="comparisons">
+            <label name="previous_from"/>
+            <field name="previous_from"/>
+            <label name="previous_to"/>
+            <field name="previous_to"/>
+            <button name="compare" colspan="4"/>
+            <field name="comparisons" colspan="4" mode="tree,form"/>
+        </page>
+        <page name="weeks">
+            <label name="manual_end"/>
+            <field name="manual_end"/>
+            <label name="status"/>
+            <field name="status"/>
+            <button name="import_week" colspan="4"/>
+            <field name="weeks" colspan="4" mode="tree,form"/>
+        </page>
+    </notebook>
+</form>

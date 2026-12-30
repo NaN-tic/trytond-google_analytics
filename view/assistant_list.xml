@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="date"/>
+    <field name="property"/>
+    <field name="assistant"/>
+    <field name="sessions"/>
+</tree>

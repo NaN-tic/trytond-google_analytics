@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="day"/>
+    <field name="country"/>
+    <field name="region"/>
+    <field name="channel"/>
+    <field name="source"/>
+    <field name="landing"/>
+    <field name="assistant"/>
+    <field name="sessions"/>
+</tree>

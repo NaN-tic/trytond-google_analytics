@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<form>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="state"/>
+    <field name="state"/>
+    <label name="date_from"/>
+    <field name="date_from"/>
+    <label name="date_to"/>
+    <field name="date_to"/>
+    <label name="ga"/>
+    <field name="ga"/>
+    <label name="seo"/>
+    <field name="seo"/>
+    <label name="refresh"/>
+    <field name="refresh"/>
+    <label name="background"/>
+    <field name="background"/>
+    <label name="processed"/>
+    <field name="processed"/>
+    <label name="total"/>
+    <field name="total"/>
+    <label name="missing_ga"/>
+    <field name="missing_ga"/>
+    <label name="missing_seo"/>
+    <field name="missing_seo"/>
+    <label name="next_day"/>
+    <field name="next_day"/>
+    <button name="resume" colspan="2"/>
+</form>

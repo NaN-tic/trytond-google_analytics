@@ -1,0 +1,129 @@
+Google Analytics per a Tryton 8.2
+=================================
+
+A Màrqueting → Google Analytics → Configuració → Connexions, crea una fitxa per empresa
+i compte. Marca Search Console si cal. Desa i prem «Connecta amb Google».
+La pàgina temporal de Tryton permet importar el JSON de l’aplicació web i
+inicia el consentiment a Google. Caduca al cap de 15 minuts. Obre-la al
+mateix navegador que faràs servir per autoritzar el compte.
+
+Torna a Tryton i recarrega la fitxa. «Comprova i actualitza les propietats»
+consulta el catàleg. «Vincula una propietat» permet triar el lloc i el domini.
+Si ja existeix per a la mateixa empresa, identificador i domini, se'n
+conserven la configuració i l'històric. La revocació impedeix noves
+importacions des d'aquesta connexió. No es canvia automàticament als fitxers
+del servidor. Google pot revocar altres permisos del mateix projecte.
+
+Per a les credencials antigues a Màrqueting → Google Analytics → Configuració → Propietats,
+crea una propietat per
+empresa i domini. Introdueix l'identificador numèric de GA4, el domini
+sense protocol ni ruta i, opcionalment, el lloc exacte de Search Console
+(https://www.example.org/ o sc-domain:example.org) i la marca.
+
+A Propietats, tria un diumenge ja passat i prem «Importa la setmana».
+Si el deixes buit s'importa l'última setmana tancada. La tasca programada
+ignora aquesta data manual. El calendari de tall es calcula a Europe/Madrid.
+Google interpreta les dates de GA4 en el fus de la propietat.
+
+A Informes setmanals, obre una setmana per veure els valors actuals,
+anteriors i la diferència absoluta. Els codis dels indicadors són estables
+per facilitar la consulta des d'un agent o un panell de Tryton.
+
+* google.analytics.property configura l'origen i indica l'últim resultat.
+* google.analytics.week conté una fila per propietat i diumenge.
+* google.analytics.metric conté una fila per setmana i indicador.
+  Els camps name, value, previous i change permeten consultar el detall.
+
+Cada importació compara de dilluns a diumenge amb els set dies anteriors.
+La reimportació actualitza la mateixa setmana. Si les dades de GA4 estan
+incompletes, es conserva l'informe anterior i la propietat indica un error.
+Revisa els avisos del registre de trytond. Per canviar el domini, l'empresa,
+la marca o la propietat després de la primera lectura, crea una altra fitxa.
+
+Criteris del seguiment comercial
+--------------------------------
+
+Les importacions GA4 descobreixen automàticament valors nous. A
+Configuració pots afegir registres per avançat i editar la classificació
+per propietat. Les reimportacions respecten els canvis manuals.
+
+* Esdeveniments conserva els noms detectats i permet assignar una categoria
+  lliure. La marca d'esdeveniment clau prové de Google Analytics Admin API.
+  Si la consulta falla, es conserva l'última marca i la propietat ho indica.
+  El catàleg mostra l'estat actual de Google, no l'històric de les marques.
+* Mercats registra països i regions. Marca «Inclou als informes» per obtenir
+  el desglossament setmanal i comparatiu. Una regió ja forma part del país.
+* Fonts de trànsit permet indicar el nom de l'assistent o deixar-lo en blanc
+  per excloure aquesta font del recompte d'IA. Les fonts conegudes tenen una
+  proposta inicial que pots modificar.
+* Dominis permet marcar els dominis de proves per calcular testViews.
+  Els totals públics segueixen limitats al domini de la propietat.
+* Les classificacions s'apliquen a la propera importació. Per actualitzar
+  períodes antics cal tornar-los a importar amb actualització activada.
+* Search Console compara períodes de 28 dies amb una setmana de marge.
+  Tria un país ISO de tres lletres abans d'importar o deixa'l en blanc per
+  incloure'ls tots. Les propietats existents amb Search Console conserven
+  Espanya. Les consultes visibles s'agrupen per marca i genèriques.
+
+Consulta INSTALL per configurar els accessos i la tasca programada.
+
+Historial diari i comparatives
+------------------------------
+
+A Propietats, selecciona «Des del» i «Fins al» i prem «Importa els dies».
+S'accepten fins a 31 dies tancats per operació. Sense dates es llegeixen
+els set dies fins ahir. La importació substitueix els detalls de cada dia
+amb dades noves. Si falta una fila de GA4 o Search Console, el seu estat ho
+indica i es conserven els valors previs. Exclou aquests valors dels totals
+definitius fins que la font hagi tornat a informar del dia.
+
+A Historial diari trobaràs els totals i el detall de cada esdeveniment.
+Trànsit desglossa les sessions per país, regió, canal, origen i pàgina d'entrada.
+L'assistent s'identifica pel domini d'origen. A Consultes de Search Console
+es mostren les consultes visibles per URL i dispositiu del mercat configurat.
+Les consultes anònimes i els límits de Google poden fer que la suma del
+detall sigui inferior al total. El CTR diari es mostra en percentatge.
+
+A Última comparativa, tria també les dates de referència, o deixa-les
+buides per comparar amb el període immediatament anterior de la mateixa
+durada. «Compara els períodes» consulta Google per als dos intervals
+(fins a 366 dies cadascun). Així els usuaris actius es dedupliquen dins
+de cada període. Els indicadors segueixen les unitats de l'informe setmanal
+(CTR com a proporció). Es comparteix l'última comparativa per propietat.
+Si la consulta falla es conserva la comparativa anterior i les seves dates.
+Search Console pot trigar uns dies a oferir dades definitives.
+
+Importació d'un històric a mida
+-------------------------------
+
+Des del menú Importacions o des de la fitxa de la propietat, prem «Importa
+l’històric». Tria les dates inicial i final incloses, fins ahir. Per defecte
+s'ofereixen els darrers 30 dies. Selecciona GA4, Search Console o les dues
+fonts. «Actualitza les dades existents» permet tornar a importar els dies
+ja mesurats. Si ho deixes desmarcat, es conserven els resultats correctes
+de cada font. La disponibilitat de dades depèn de Google.
+
+Per a més de 31 dies mantén «Executa en segon pla». Cada bloc de fins a
+31 dies es desa abans de processar el següent. Actualitza el Registre
+d’importacions per consultar el progrés, els dies sense dades i els errors.
+Quan una font falla, corregeix la connexió i prem «Reprèn» a la fitxa de
+la importació. Es repetirà el bloc interromput. Els dies sense dades
+es poden recuperar amb una nova importació del període afectat.
+
+Consultes i informes
+--------------------
+
+A Analítica web, Pàgines d’entrada agrupa les sessions per dia i ruta.
+Conversions mostra el detall de cada esdeveniment. Trànsit d’IA
+agrupa sessions per assistent i dia, si s’ha pogut identificar l’origen.
+
+A Search Console, Consultes mostra el detall per dispositiu. Pàgines i
+Posicionament agrupen les consultes visibles per URL i terme respectivament,
+per propietat i dia. El CTR es calcula sobre les impressions totals i la
+posició mitjana es pondera per impressions.
+
+A Informes, Mensuals agrupa els dies importats de cada propietat. La data
+identifica el primer dia del mes. Els comptadors de dies indiquen la
+cobertura de cada font. Es fan servir els totals diaris de Search Console,
+inclosos els clics sense consulta visible. Per obtenir els usuaris actius
+únics d’un mes, compara el període des de Propietats.

@@ -1,0 +1,102 @@
+<?xml version="1.0"?>
+<tryton>
+    <data>
+        <record model="ir.action.url" id="act_connect">
+            <field name="name">Connect with Google</field>
+            <field name="url">https://console.cloud.google.com/auth/clients</field>
+        </record>
+        <record model="ir.ui.view" id="connection_list">
+            <field name="model">google.analytics.connection</field>
+            <field name="type">tree</field>
+            <field name="name">connection_list</field>
+        </record>
+        <record model="ir.ui.view" id="connection_form">
+            <field name="model">google.analytics.connection</field>
+            <field name="type">form</field>
+            <field name="name">connection_form</field>
+        </record>
+        <record model="ir.ui.view" id="select_form">
+            <field name="model">google.analytics.select.start</field>
+            <field name="type">form</field>
+            <field name="name">select_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_connection">
+            <field name="name">Connections</field>
+            <field name="res_model">google.analytics.connection</field>
+        </record>
+        <menuitem id="menu_connection" parent="menu_settings" action="act_connection" sequence="10"/>
+        <record model="ir.action.wizard" id="act_select">
+            <field name="name">Link Property</field>
+            <field name="wiz_name">google.analytics.select</field>
+            <field name="model">google.analytics.connection</field>
+        </record>
+        <record model="ir.action-res.group" id="action_group_select">
+            <field name="action" ref="act_select"/>
+            <field name="group" ref="group_admin"/>
+        </record>
+        <record model="ir.action-res.group" id="action_group_connection">
+            <field name="action" ref="act_connection"/>
+            <field name="group" ref="group_admin"/>
+        </record>
+        <record model="ir.model.access" id="access_connection_base">
+            <field name="model">google.analytics.connection</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_connection_admin">
+            <field name="model">google.analytics.connection</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_delete" eval="True"/>
+        </record>
+        <record model="ir.rule.group" id="rules_connection">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.connection</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_connection">
+            <field name="domain" eval="[('company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_connection"/>
+        </record>
+        <record model="ir.model.button" id="button_connect">
+            <field name="model">google.analytics.connection</field>
+            <field name="name">connect</field>
+            <field name="string">Connect with Google</field>
+        </record>
+        <record model="ir.model.button" id="button_refresh">
+            <field name="model">google.analytics.connection</field>
+            <field name="name">refresh</field>
+            <field name="string">Check and Refresh Properties</field>
+        </record>
+        <record model="ir.model.button" id="button_select_property">
+            <field name="model">google.analytics.connection</field>
+            <field name="name">select_property</field>
+            <field name="string">Link Property</field>
+        </record>
+        <record model="ir.model.button" id="button_revoke">
+            <field name="model">google.analytics.connection</field>
+            <field name="name">revoke</field>
+            <field name="confirm">Revoke Google access for this connection?</field>
+            <field name="string">Revoke Access</field>
+        </record>
+        <record model="ir.message" id="msg_locked">
+            <field name="text">Disconnect before changing access. Create a new connection to change company.</field>
+        </record>
+        <record model="ir.message" id="msg_key">
+            <field name="text">Check the installation key and public URL.</field>
+        </record>
+        <record model="ir.message" id="msg_check">
+            <field name="text">Check the Google connection, permissions and Analytics Admin API.</field>
+        </record>
+        <record model="ir.message" id="msg_revoke">
+            <field name="text">Google could not confirm revocation. Try again.</field>
+        </record>
+        <record model="ir.message" id="msg_search">
+            <field name="text">This property requires Search Console access.</field>
+        </record>
+    </data>
+</tryton>

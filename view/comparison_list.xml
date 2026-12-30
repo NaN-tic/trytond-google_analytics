@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="property"/>
+    <field name="name"/>
+    <field name="value"/>
+    <field name="previous"/>
+    <field name="change"/>
+    <field name="date_from"/>
+    <field name="date_to"/>
+    <field name="previous_from"/>
+    <field name="previous_to"/>
+</tree>

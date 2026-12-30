@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="property"/>
+    <field name="date_from"/>
+    <field name="date_to"/>
+    <field name="ga"/>
+    <field name="seo"/>
+    <field name="state"/>
+    <field name="processed"/>
+    <field name="total"/>
+    <field name="next_day"/>
+    <field name="missing_ga"/>
+    <field name="missing_seo"/>
+</tree>

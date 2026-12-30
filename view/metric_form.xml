@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<form>
+    <label name="name"/>
+    <field name="name"/>
+    <label name="previous"/>
+    <field name="previous"/>
+    <label name="value"/>
+    <field name="value"/>
+    <label name="change"/>
+    <field name="change"/>
+</form>

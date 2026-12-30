@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<form>
+    <label name="date"/>
+    <field name="date"/>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="ga_status"/>
+    <field name="ga_status"/>
+    <label name="users"/>
+    <field name="users"/>
+    <label name="sessions"/>
+    <field name="sessions"/>
+    <label name="views"/>
+    <field name="views"/>
+    <label name="ai"/>
+    <field name="ai"/>
+    <label name="generate_lead"/>
+    <field name="generate_lead"/>
+    <label name="request_demo"/>
+    <field name="request_demo"/>
+    <label name="request_erp_guide"/>
+    <field name="request_erp_guide"/>
+    <label name="download_erp_guide"/>
+    <field name="download_erp_guide"/>
+    <label name="search_status"/>
+    <field name="search_status"/>
+    <label name="clicks"/>
+    <field name="clicks"/>
+    <label name="impressions"/>
+    <field name="impressions"/>
+    <label name="ctr"/>
+    <field name="ctr"/>
+    <label name="position"/>
+    <field name="position"/>
+    <newline/>
+    <notebook colspan="4">
+        <page name="events">
+            <field name="events" colspan="4"/>
+        </page>
+        <page name="traffic">
+            <field name="traffic" colspan="4"/>
+        </page>
+        <page name="searches">
+            <field name="searches" colspan="4"/>
+        </page>
+    </notebook>
+</form>

@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<form col="2">
+    <label name="property_id"/>
+    <field name="property_id"/>
+    <label name="hostname"/>
+    <field name="hostname"/>
+    <label name="search_site"/>
+    <field name="search_site"/>
+    <label name="brand"/>
+    <field name="brand"/>
+</form>

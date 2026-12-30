@@ -1,0 +1,287 @@
+<?xml version="1.0"?>
+<tryton>
+    <data>
+        <record model="ir.ui.view" id="landing_list">
+            <field name="model">google.analytics.landing</field>
+            <field name="type">tree</field>
+            <field name="name">landing_list</field>
+        </record>
+        <record model="ir.ui.view" id="landing_form">
+            <field name="model">google.analytics.landing</field>
+            <field name="type">form</field>
+            <field name="name">landing_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_landing">
+            <field name="name">Landing Pages</field>
+            <field name="res_model">google.analytics.landing</field>
+        </record>
+        <menuitem id="menu_landing" parent="menu_web" action="act_landing" sequence="30"/>
+        <record model="ir.model.access" id="access_landing_base">
+            <field name="model">google.analytics.landing</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_landing_reader">
+            <field name="model">google.analytics.landing</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_landing_admin">
+            <field name="model">google.analytics.landing</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_landing">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.landing</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_landing">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_landing"/>
+        </record>
+        <record model="ir.ui.view" id="conversion_list">
+            <field name="model">google.analytics.conversion</field>
+            <field name="type">tree</field>
+            <field name="name">conversion_list</field>
+        </record>
+        <record model="ir.ui.view" id="conversion_form">
+            <field name="model">google.analytics.conversion</field>
+            <field name="type">form</field>
+            <field name="name">conversion_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_conversion">
+            <field name="name">Conversions</field>
+            <field name="res_model">google.analytics.conversion</field>
+        </record>
+        <menuitem id="menu_conversion" parent="menu_web" action="act_conversion" sequence="40"/>
+        <record model="ir.model.access" id="access_conversion_base">
+            <field name="model">google.analytics.conversion</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_conversion_reader">
+            <field name="model">google.analytics.conversion</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_conversion_admin">
+            <field name="model">google.analytics.conversion</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_conversion">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.conversion</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_conversion">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_conversion"/>
+        </record>
+        <record model="ir.ui.view" id="assistant_list">
+            <field name="model">google.analytics.assistant</field>
+            <field name="type">tree</field>
+            <field name="name">assistant_list</field>
+        </record>
+        <record model="ir.ui.view" id="assistant_form">
+            <field name="model">google.analytics.assistant</field>
+            <field name="type">form</field>
+            <field name="name">assistant_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_assistant">
+            <field name="name">AI Traffic</field>
+            <field name="res_model">google.analytics.assistant</field>
+        </record>
+        <menuitem id="menu_assistant" parent="menu_web" action="act_assistant" sequence="50"/>
+        <record model="ir.model.access" id="access_assistant_base">
+            <field name="model">google.analytics.assistant</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_assistant_reader">
+            <field name="model">google.analytics.assistant</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_assistant_admin">
+            <field name="model">google.analytics.assistant</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_assistant">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.assistant</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_assistant">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_assistant"/>
+        </record>
+        <record model="ir.ui.view" id="page_list">
+            <field name="model">google.analytics.page</field>
+            <field name="type">tree</field>
+            <field name="name">page_list</field>
+        </record>
+        <record model="ir.ui.view" id="page_form">
+            <field name="model">google.analytics.page</field>
+            <field name="type">form</field>
+            <field name="name">page_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_page">
+            <field name="name">Pages</field>
+            <field name="res_model">google.analytics.page</field>
+        </record>
+        <menuitem id="menu_page" parent="menu_seo" action="act_page" sequence="20"/>
+        <record model="ir.model.access" id="access_page_base">
+            <field name="model">google.analytics.page</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_page_reader">
+            <field name="model">google.analytics.page</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_page_admin">
+            <field name="model">google.analytics.page</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_page">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.page</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_page">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_page"/>
+        </record>
+        <record model="ir.ui.view" id="ranking_list">
+            <field name="model">google.analytics.ranking</field>
+            <field name="type">tree</field>
+            <field name="name">ranking_list</field>
+        </record>
+        <record model="ir.ui.view" id="ranking_form">
+            <field name="model">google.analytics.ranking</field>
+            <field name="type">form</field>
+            <field name="name">ranking_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_ranking">
+            <field name="name">Rankings</field>
+            <field name="res_model">google.analytics.ranking</field>
+        </record>
+        <menuitem id="menu_ranking" parent="menu_seo" action="act_ranking" sequence="30"/>
+        <record model="ir.model.access" id="access_ranking_base">
+            <field name="model">google.analytics.ranking</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_ranking_reader">
+            <field name="model">google.analytics.ranking</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_ranking_admin">
+            <field name="model">google.analytics.ranking</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_ranking">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.ranking</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_ranking">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_ranking"/>
+        </record>
+        <record model="ir.ui.view" id="month_list">
+            <field name="model">google.analytics.month</field>
+            <field name="type">tree</field>
+            <field name="name">month_list</field>
+        </record>
+        <record model="ir.ui.view" id="month_form">
+            <field name="model">google.analytics.month</field>
+            <field name="type">form</field>
+            <field name="name">month_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_month">
+            <field name="name">Monthly Reports</field>
+            <field name="res_model">google.analytics.month</field>
+        </record>
+        <menuitem id="menu_month" parent="menu_reports" action="act_month" sequence="30"/>
+        <record model="ir.model.access" id="access_month_base">
+            <field name="model">google.analytics.month</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_month_reader">
+            <field name="model">google.analytics.month</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_month_admin">
+            <field name="model">google.analytics.month</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_month">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.month</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_month">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_month"/>
+        </record>
+    </data>
+</tryton>

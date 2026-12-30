@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<form>
+    <label name="day"/>
+    <field name="day"/>
+    <label name="query"/>
+    <field name="query"/>
+    <label name="page"/>
+    <field name="page"/>
+    <label name="device"/>
+    <field name="device"/>
+    <label name="clicks"/>
+    <field name="clicks"/>
+    <label name="impressions"/>
+    <field name="impressions"/>
+    <label name="ctr"/>
+    <field name="ctr"/>
+    <label name="position"/>
+    <field name="position"/>
+</form>

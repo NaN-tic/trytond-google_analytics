@@ -1,0 +1,75 @@
+Instal·lació
+============
+
+Instal·la el paquet al mateix entorn que trytond, actualitza la llista de
+mòduls i activa google_analytics amb les dependències company i marketing.
+
+Connexions OAuth des del client
+--------------------------------
+
+Configura una sola vegada un origen de confiança per base de dades i una
+clau Fernet privada per instal·lació. Per generar-la en un fitxer nou,
+executa amb l'usuari de Tryton dins d'un directori privat
+
+    umask 077
+    python -c "from cryptography.fernet import Fernet; open('analytics.key','xb').write(Fernet.generate_key())"
+
+[google_analytics]
+origin.exemple = https://erp.example.org
+key_file = /etc/tryton/analytics.key
+
+Conserva una còpia segura de la clau fora de la base de dades. Els processos
+web i els de planificació han de compartir la mateixa configuració. Només
+s'admet HTTP a localhost o 127.0.0.1. El proxy ha de preservar el domini i
+l'esquema públics. Exclou del registre d'accessos les rutes temporals de
+/google-analytics/ i els paràmetres del retorn. No activis el registre de
+cossos de petició. No comparteixis claus amb altres entorns. L'autorització
+queda vinculada a l'origen, la base, l'empresa i el registre de connexió.
+
+La connexió requereix un client OAuth web de Google Cloud i les API
+Analytics Admin i Analytics Data. Per a Search Console activa també la seva
+API. Registra la URL de retorn de la fitxa abans de descarregar el JSON.
+L'aplicació ha de permetre l'usuari en la configuració de consentiment.
+Google pot limitar la durada de les autoritzacions en mode de proves.
+
+Compatibilitat amb propietats sense connexió vinculada
+------------------------------------------------------
+
+Habilita Google Analytics Data API i, si escau, Search Console API.
+Concedeix accés de lectura a la propietat de GA4 i al lloc de Search
+Console. Desa els JSON fora del repositori i del directori web, amb
+permisos 0600 per a l'usuari que executa Tryton i el planificador.
+S'admeten service_account i authorized_user amb refresh_token.
+En producció utilitza credencials dedicades amb permisos mínims.
+Els permisos OAuth sol·licitats són analytics.readonly i webmasters.readonly.
+
+A la configuració de trytond, defineix les rutes per base de dades,
+identificador intern d'empresa i identificador numèric de propietat GA4.
+Exemple per a una empresa amb identificador 1 a la base exemple
+
+[google_analytics]
+analytics.exemple.1.123456789 = /etc/tryton/ga4.json
+search.exemple.1.123456789 = /etc/tryton/search-console.json
+
+Reinicia els processos que llegeixen la configuració. Assigna el grup
+Màrqueting per consultar els informes i, només a les persones responsables
+de configurar i importar, també Administració de Google Analytics.
+Les regles limiten l'accés a les empreses de l'usuari.
+
+La tasca «Importa les setmanes de Google Analytics» es crea inactiva.
+Després de validar una importació manual, revisa la pròxima execució
+i el fus del servidor abans d'activar-la. La periodicitat inicial és
+dilluns a les 09.00 en el fus del servidor. Importa totes les propietats
+actives que disposin de configuració. El mòdul no envia correus ni
+modifica documents d'Oficina.
+
+La tasca «Importa les dades diàries de Google Analytics» es crea inactiva,
+amb hora 08.00 del servidor. Activa-la a Administració després de provar
+la connexió. Cal que trytond-cron s'executi amb la configuració del mòdul.
+Cada execució repassa els deu últims dies tancats. Si ja hi havia una
+recuperació programada, continua processant un bloc de 31 dies per execució.
+
+Per a les importacions en segon pla activa worker a [queue] i inicia
+trytond-worker amb la mateixa base i configuració que el servidor. Amb
+--name google_analytics es pot dedicar un procés a aquesta cua. Sense
+worker, Tryton executa les tasques en el procés que atén la petició.

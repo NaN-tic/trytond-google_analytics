@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<tryton>
+    <data>
+        <record model="ir.ui.view" id="history_start">
+            <field name="model">google.analytics.history.start</field>
+            <field name="type">form</field>
+            <field name="name">history_start</field>
+        </record>
+        <record model="ir.action.wizard" id="act_import_history">
+            <field name="name">Import History</field>
+            <field name="wiz_name">google.analytics.import_history</field>
+            <field name="model" eval="None"/>
+        </record>
+        <record model="ir.action-res.group" id="group_import_history">
+            <field name="action" ref="act_import_history"/>
+            <field name="group" ref="group_admin"/>
+        </record>
+        <menuitem id="menu_import_history" parent="menu_imports"
+            action="act_import_history" sequence="10"/>
+        <record model="ir.ui.view" id="history_list">
+            <field name="model">google.analytics.history</field>
+            <field name="type">tree</field>
+            <field name="name">history_list</field>
+        </record>
+        <record model="ir.ui.view" id="history_form">
+            <field name="model">google.analytics.history</field>
+            <field name="type">form</field>
+            <field name="name">history_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_history">
+            <field name="name">Import Log</field>
+            <field name="res_model">google.analytics.history</field>
+        </record>
+        <menuitem id="menu_history" parent="menu_imports" action="act_history" sequence="20"/>
+        <record model="ir.model.access" id="access_history_base">
+            <field name="model">google.analytics.history</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_history_reader">
+            <field name="model">google.analytics.history</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_history_admin">
+            <field name="model">google.analytics.history</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_history">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.history</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_history">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_history"/>
+        </record>
+        <record model="ir.model.button" id="button_import_history">
+            <field name="name">import_history</field>
+            <field name="model">google.analytics.property</field>
+            <field name="string">Import History</field>
+        </record>
+        <record model="ir.model.button-res.group" id="group_button_import_history">
+            <field name="button" ref="button_import_history"/>
+            <field name="group" ref="group_admin"/>
+        </record>
+        <record model="ir.model.button" id="button_resume">
+            <field name="name">resume</field>
+            <field name="model">google.analytics.history</field>
+            <field name="string">Resume</field>
+        </record>
+        <record model="ir.model.button-res.group" id="group_button_resume">
+            <field name="button" ref="button_resume"/>
+            <field name="group" ref="group_admin"/>
+        </record>
+        <record model="ir.message" id="msg_history_dates">
+            <field name="text">Select a start and end date before today, in order.</field>
+        </record>
+        <record model="ir.message" id="msg_history_source">
+            <field name="text">Select one active property and at least one configured source.</field>
+        </record>
+        <record model="ir.message" id="msg_background">
+            <field name="text">For more than 31 days, select Run in Background.</field>
+        </record>
+    </data>
+</tryton>

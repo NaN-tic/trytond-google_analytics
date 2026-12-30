@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<form>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="start_date"/>
+    <field name="start_date"/>
+    <label name="end_date"/>
+    <field name="end_date"/>
+    <label name="users"/>
+    <field name="users"/>
+    <label name="sessions"/>
+    <field name="sessions"/>
+    <label name="change"/>
+    <field name="change"/>
+    <label name="views"/>
+    <field name="views"/>
+    <label name="ai"/>
+    <field name="ai"/>
+    <label name="leads"/>
+    <field name="leads"/>
+    <label name="search_status"/>
+    <field name="search_status"/>
+    <label name="search_end"/>
+    <field name="search_end" colspan="3"/>
+    <field name="metrics" colspan="4" mode="tree,form"/>
+</form>

@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="name"/>
+    <field name="company"/>
+    <field name="property_id"/>
+    <field name="hostname"/>
+    <field name="status"/>
+</tree>

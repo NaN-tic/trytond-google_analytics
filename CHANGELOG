@@ -1,0 +1,7 @@
+8.2.0
+
+- Discover GA4 dimensions and key events per property and retain daily event counts.
+- Import weekly Google Analytics 4 and optional Search Console metrics.
+- Add daily GA4 and Search Console history, backfill and period comparisons.
+- Add selectable historical imports with a dedicated queue and resumable log.
+- Group analytics menus and add daily breakdowns and monthly reports.

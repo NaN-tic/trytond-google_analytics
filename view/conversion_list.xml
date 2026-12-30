@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="date"/>
+    <field name="property"/>
+    <field name="generate_lead"/>
+    <field name="request_demo"/>
+    <field name="request_erp_guide"/>
+    <field name="download_erp_guide"/>
+</tree>

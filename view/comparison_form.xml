@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<form>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="name"/>
+    <field name="name"/>
+    <label name="value"/>
+    <field name="value"/>
+    <label name="previous"/>
+    <field name="previous"/>
+    <label name="change"/>
+    <field name="change"/>
+    <label name="date_from"/>
+    <field name="date_from"/>
+    <label name="date_to"/>
+    <field name="date_to"/>
+    <label name="previous_from"/>
+    <field name="previous_from"/>
+    <label name="previous_to"/>
+    <field name="previous_to"/>
+</form>

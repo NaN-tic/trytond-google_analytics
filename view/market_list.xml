@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<tree>
+    <field name="property"/>
+    <field name="country"/>
+    <field name="region"/>
+    <field name="track"/>
+</tree>

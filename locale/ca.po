@@ -1,0 +1,1210 @@
+#
+msgid ""
+msgstr ""
+"Language: ca\n"
+"Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "model:google.analytics.property,name:"
+msgid "Google Analytics Property"
+msgstr "Propietat de Google Analytics"
+
+msgctxt "field:google.analytics.property,name:"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "field:google.analytics.property,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:google.analytics.property,property_id:"
+msgid "GA4 Property ID"
+msgstr "Identificador de la propietat GA4"
+
+msgctxt "field:google.analytics.property,hostname:"
+msgid "Public Host"
+msgstr "Domini públic"
+
+msgctxt "field:google.analytics.property,search_site:"
+msgid "Search Console Site"
+msgstr "Lloc de Search Console"
+
+msgctxt "field:google.analytics.property,brand:"
+msgid "Search Brand"
+msgstr "Marca de cerca"
+
+msgctxt "field:google.analytics.property,manual_end:"
+msgid "Sunday for Manual Import"
+msgstr "Diumenge per a la importació manual"
+
+msgctxt "selection:google.analytics.property,status:"
+msgid "Not Imported"
+msgstr "Sense importar"
+
+msgctxt "selection:google.analytics.property,status:"
+msgid "Imported"
+msgstr "Importat"
+
+msgctxt "selection:google.analytics.property,status:"
+msgid "Search Console Pending"
+msgstr "Search Console pendent"
+
+msgctxt "selection:google.analytics.property,status:"
+msgid "GA4 Error"
+msgstr "Error de GA4"
+
+msgctxt "field:google.analytics.property,status:"
+msgid "Last Attempt"
+msgstr "Últim intent"
+
+msgctxt "field:google.analytics.property,weeks:"
+msgid "History"
+msgstr "Historial setmanal"
+
+msgctxt "model:google.analytics.week,name:"
+msgid "Google Analytics Week"
+msgstr "Setmana de Google Analytics"
+
+msgctxt "field:google.analytics.week,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.week,start_date:"
+msgid "From"
+msgstr "Des del"
+
+msgctxt "field:google.analytics.week,end_date:"
+msgid "To"
+msgstr "Fins al"
+
+msgctxt "field:google.analytics.week,users:"
+msgid "Active Users"
+msgstr "Usuaris actius"
+
+msgctxt "field:google.analytics.week,sessions:"
+msgid "Sessions"
+msgstr "Sessions"
+
+msgctxt "field:google.analytics.week,change:"
+msgid "Session Change"
+msgstr "Variació de sessions"
+
+msgctxt "field:google.analytics.week,views:"
+msgid "Page Views"
+msgstr "Visualitzacions"
+
+msgctxt "field:google.analytics.week,ai:"
+msgid "AI Sessions"
+msgstr "Sessions d’IA"
+
+msgctxt "field:google.analytics.week,leads:"
+msgid "GA4 Leads"
+msgstr "Contactes de GA4"
+
+msgctxt "selection:google.analytics.week,search_status:"
+msgid "Not Configured"
+msgstr "Sense configurar"
+
+msgctxt "selection:google.analytics.week,search_status:"
+msgid "Imported"
+msgstr "Importat"
+
+msgctxt "selection:google.analytics.week,search_status:"
+msgid "Pending (previous data retained)"
+msgstr "Pendent (es conserven les dades anteriors)"
+
+msgctxt "field:google.analytics.week,search_end:"
+msgid "Search Console Through"
+msgstr "Search Console fins al"
+
+msgctxt "field:google.analytics.week,metrics:"
+msgid "Comparison"
+msgstr "Comparativa"
+
+msgctxt "model:google.analytics.metric,name:"
+msgid "Google Analytics Metric"
+msgstr "Indicador de Google Analytics"
+
+msgctxt "field:google.analytics.metric,week:"
+msgid "Week"
+msgstr "Setmana"
+
+msgctxt "field:google.analytics.metric,name:"
+msgid "Indicator"
+msgstr "Indicador"
+
+msgctxt "field:google.analytics.metric,previous:"
+msgid "Previous"
+msgstr "Anterior"
+
+msgctxt "field:google.analytics.metric,value:"
+msgid "Current"
+msgstr "Actual"
+
+msgctxt "field:google.analytics.metric,change:"
+msgid "Change"
+msgstr "Variació"
+
+msgctxt "model:res.group,name:group_admin"
+msgid "Google Analytics Administration"
+msgstr "Administració de Google Analytics"
+
+msgctxt "model:ir.model.button,string:button_import"
+msgid "Import Week"
+msgstr "Importa la setmana"
+
+msgctxt "model:ir.message,text:msg_unique"
+msgid "This record already exists."
+msgstr "Aquest registre ja existeix."
+
+msgctxt "model:ir.message,text:msg_invalid"
+msgid ""
+"Check the numeric GA4 ID, public hostname, Search Console site and completed"
+" Sunday."
+msgstr ""
+"Revisa l’identificador numèric de GA4, el domini públic, el lloc de Search "
+"Console i que el diumenge ja hagi passat."
+
+msgctxt "model:ir.message,text:msg_history"
+msgid "Create a new property to change the source of historical data."
+msgstr ""
+"Crea una propietat nova per canviar l’origen de les dades històriques."
+
+msgctxt "model:ir.action.act_window,name:act_week"
+msgid "Weekly Reports"
+msgstr "Informes setmanals"
+
+msgctxt "model:ir.action.act_window,name:act_property"
+msgid "Properties"
+msgstr "Propietats"
+
+msgctxt "model:ir.ui.menu,name:menu_property"
+msgid "Properties"
+msgstr "Propietats"
+
+msgctxt "model:ir.ui.menu,name:menu_week"
+msgid "Weekly Reports"
+msgstr "Setmanals"
+
+msgctxt "selection:ir.cron,method:"
+msgid "Import Google Analytics Weeks"
+msgstr "Importa les setmanes de Google Analytics"
+
+msgctxt "field:google.analytics.connection,name:"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "field:google.analytics.connection,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:google.analytics.connection,use_search:"
+msgid "Request Search Console Access"
+msgstr "Demana accés a Search Console"
+
+msgctxt "field:google.analytics.connection,client_id:"
+msgid "Client ID"
+msgstr "Identificador del client"
+
+msgctxt "field:google.analytics.connection,email:"
+msgid "Google Account"
+msgstr "Compte de Google"
+
+msgctxt "field:google.analytics.connection,redirect_uri:"
+msgid "Redirect URI"
+msgstr "URL de retorn"
+
+msgctxt "field:google.analytics.connection,status:"
+msgid "Status"
+msgstr "Estat"
+
+msgctxt "field:google.analytics.connection,properties:"
+msgid "Available Properties"
+msgstr "Propietats disponibles"
+
+msgctxt "field:google.analytics.property,connection:"
+msgid "Google Connection"
+msgstr "Connexió de Google"
+
+msgctxt "model:ir.message,text:msg_locked"
+msgid ""
+"Disconnect before changing access. Create a new connection to change "
+"company."
+msgstr ""
+"Desconnecta abans de canviar els permisos. Crea una connexió nova per "
+"canviar d’empresa."
+
+msgctxt "model:ir.message,text:msg_key"
+msgid "Check the installation key and public URL."
+msgstr "Revisa la clau de la instal·lació i l’URL pública."
+
+msgctxt "model:ir.message,text:msg_check"
+msgid "Check the Google connection, permissions and Analytics Admin API."
+msgstr "Comprova la connexió amb Google, els permisos i Analytics Admin API."
+
+msgctxt "model:ir.message,text:msg_revoke"
+msgid "Google could not confirm revocation. Try again."
+msgstr "Google no ha confirmat la revocació. Torna-ho a provar."
+
+msgctxt "model:ir.message,text:msg_search"
+msgid "This property requires Search Console access."
+msgstr "Aquesta propietat necessita accés a Search Console."
+
+msgctxt "model:ir.model.button,string:button_connect"
+msgid "Connect with Google"
+msgstr "Connecta amb Google"
+
+msgctxt "model:ir.model.button,string:button_refresh"
+msgid "Check and Refresh Properties"
+msgstr "Comprova i actualitza les propietats"
+
+msgctxt "model:ir.model.button,string:button_select_property"
+msgid "Link Property"
+msgstr "Vincula una propietat"
+
+msgctxt "model:ir.model.button,string:button_revoke"
+msgid "Revoke Access"
+msgstr "Revoca l’accés"
+
+msgctxt "model:ir.ui.menu,name:menu_connection"
+msgid "Connections"
+msgstr "Connexions"
+
+msgctxt "model:ir.action.act_window,name:act_connection"
+msgid "Connections"
+msgstr "Connexions"
+
+msgctxt "wizard_button:google.analytics.select,start,link:"
+msgid "Link Property"
+msgstr "Vincula una propietat"
+
+msgctxt "model:ir.action.wizard,name:act_select"
+msgid "Link Property"
+msgstr "Vincula una propietat"
+
+msgctxt "wizard_button:google.analytics.select,start,end:"
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgctxt "selection:google.analytics.connection,status:"
+msgid "Not Connected"
+msgstr "Sense connexió"
+
+msgctxt "selection:google.analytics.connection,status:"
+msgid "Awaiting Authorization"
+msgstr "Pendent d’autorització"
+
+msgctxt "selection:google.analytics.connection,status:"
+msgid "Connected"
+msgstr "Connectat"
+
+msgctxt "selection:google.analytics.connection,status:"
+msgid "Check Analytics Admin API"
+msgstr "Revisa Analytics Admin API"
+
+msgctxt "field:google.analytics.select.start,property_id:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.select.start,hostname:"
+msgid "Public Host"
+msgstr "Domini públic"
+
+msgctxt "field:google.analytics.select.start,brand:"
+msgid "Search Brand"
+msgstr "Marca de cerca"
+
+msgctxt "field:google.analytics.select.start,search_site:"
+msgid "Search Console Site"
+msgstr "Lloc de Search Console"
+
+msgctxt "model:google.analytics.connection,name:"
+msgid "Google Analytics Connection"
+msgstr "Connexió de Google Analytics"
+
+msgctxt "model:ir.model.button,confirm:button_revoke"
+msgid "Revoke Google access for this connection?"
+msgstr "Vols revocar l’accés a Google per a aquesta connexió?"
+
+msgctxt "model:ir.model.button,string:button_import_days"
+msgid "Import Days"
+msgstr "Importa els dies"
+
+msgctxt "model:ir.model.button,string:button_compare"
+msgid "Compare Periods"
+msgstr "Compara els períodes"
+
+msgctxt "model:ir.message,text:msg_range"
+msgid "Select completed dates in order, up to %(limit)s days."
+msgstr "Selecciona dates passades en ordre, fins a %(limit)s dies."
+
+msgctxt "model:ir.message,text:msg_compare"
+msgid "Could not compare GA4 periods. Check access and dates."
+msgstr "No s’han pogut comparar els períodes de GA4. Revisa l’accés i les dates."
+
+msgctxt "model:ir.message,text:msg_search_compare"
+msgid "Search Console unavailable. Try earlier dates."
+msgstr "Search Console no està disponible. Prova amb dates anteriors."
+
+msgctxt "model:ir.ui.menu,name:menu_day"
+msgid "Daily History"
+msgstr "Historial diari"
+
+msgctxt "model:ir.action.act_window,name:act_day"
+msgid "Daily History"
+msgstr "Historial diari"
+
+msgctxt "model:google.analytics.day,name:"
+msgid "Daily History"
+msgstr "Historial diari"
+
+msgctxt "model:ir.ui.menu,name:menu_traffic"
+msgid "Traffic"
+msgstr "Trànsit"
+
+msgctxt "model:ir.action.act_window,name:act_traffic"
+msgid "Traffic"
+msgstr "Trànsit"
+
+msgctxt "model:google.analytics.traffic,name:"
+msgid "Traffic"
+msgstr "Trànsit"
+
+msgctxt "model:ir.ui.menu,name:menu_search"
+msgid "Search Queries"
+msgstr "Consultes"
+
+msgctxt "model:ir.action.act_window,name:act_search"
+msgid "Search Queries"
+msgstr "Consultes de Search Console"
+
+msgctxt "model:google.analytics.search,name:"
+msgid "Search Queries"
+msgstr "Consultes de Search Console"
+
+msgctxt "model:ir.ui.menu,name:menu_comparison"
+msgid "Last Comparison"
+msgstr "Comparatives"
+
+msgctxt "model:ir.action.act_window,name:act_comparison"
+msgid "Last Comparison"
+msgstr "Última comparativa"
+
+msgctxt "model:google.analytics.comparison,name:"
+msgid "Last Comparison"
+msgstr "Última comparativa"
+
+msgctxt "selection:ir.cron,method:"
+msgid "Import Daily Google Analytics"
+msgstr "Importa les dades diàries de Google Analytics"
+
+msgctxt "field:google.analytics.property,date_from:"
+msgid "From"
+msgstr "Des del"
+
+msgctxt "field:google.analytics.property,date_to:"
+msgid "To"
+msgstr "Fins al"
+
+msgctxt "field:google.analytics.property,previous_from:"
+msgid "Compare From"
+msgstr "Compara des del"
+
+msgctxt "field:google.analytics.property,previous_to:"
+msgid "Compare To"
+msgstr "Compara fins al"
+
+msgctxt "field:google.analytics.property,history_from:"
+msgid "Recover History From"
+msgstr "Recupera l’històric des del"
+
+msgctxt "field:google.analytics.property,history_next:"
+msgid "Next Historical Day"
+msgstr "Següent dia de l’històric"
+
+msgctxt "field:google.analytics.property,daily_status:"
+msgid "Daily Import"
+msgstr "Importació diària"
+
+msgctxt "selection:google.analytics.property,daily_status:"
+msgid "Not Imported"
+msgstr "Sense importar"
+
+msgctxt "selection:google.analytics.property,daily_status:"
+msgid "Imported"
+msgstr "Importat"
+
+msgctxt "selection:google.analytics.property,daily_status:"
+msgid "Search Console Pending"
+msgstr "Search Console pendent"
+
+msgctxt "selection:google.analytics.property,daily_status:"
+msgid "GA4 Error"
+msgstr "Error de GA4"
+
+msgctxt "field:google.analytics.property,days:"
+msgid "Daily History"
+msgstr "Historial diari"
+
+msgctxt "field:google.analytics.property,comparisons:"
+msgid "Last Comparison"
+msgstr "Última comparativa"
+
+msgctxt "field:google.analytics.search,clicks:"
+msgid "Clicks"
+msgstr "Clics"
+
+msgctxt "field:google.analytics.day,clicks:"
+msgid "Clicks"
+msgstr "Clics"
+
+msgctxt "field:google.analytics.search,impressions:"
+msgid "Impressions"
+msgstr "Impressions"
+
+msgctxt "field:google.analytics.day,impressions:"
+msgid "Impressions"
+msgstr "Impressions"
+
+msgctxt "field:google.analytics.search,ctr:"
+msgid "CTR (%)"
+msgstr "CTR (%)"
+
+msgctxt "field:google.analytics.day,ctr:"
+msgid "CTR (%)"
+msgstr "CTR (%)"
+
+msgctxt "field:google.analytics.search,position:"
+msgid "Position"
+msgstr "Posició"
+
+msgctxt "field:google.analytics.day,position:"
+msgid "Position"
+msgstr "Posició"
+
+msgctxt "field:google.analytics.day,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.day,date:"
+msgid "Date"
+msgstr "Data"
+
+msgctxt "field:google.analytics.day,users:"
+msgid "Active Users"
+msgstr "Usuaris actius"
+
+msgctxt "field:google.analytics.day,sessions:"
+msgid "Sessions"
+msgstr "Sessions"
+
+msgctxt "field:google.analytics.day,views:"
+msgid "Page Views"
+msgstr "Visualitzacions"
+
+msgctxt "field:google.analytics.day,ai:"
+msgid "AI Sessions"
+msgstr "Sessions d’IA"
+
+msgctxt "field:google.analytics.day,generate_lead:"
+msgid "GA4 Leads"
+msgstr "Contactes de GA4"
+
+msgctxt "field:google.analytics.day,request_demo:"
+msgid "Demo Requests"
+msgstr "Sol·licituds de demostració"
+
+msgctxt "field:google.analytics.day,request_erp_guide:"
+msgid "Guide Requests"
+msgstr "Sol·licituds de guia"
+
+msgctxt "field:google.analytics.day,download_erp_guide:"
+msgid "Guide Downloads"
+msgstr "Descàrregues de guia"
+
+msgctxt "field:google.analytics.day,search_status:"
+msgid "Search Console"
+msgstr "Search Console"
+
+msgctxt "selection:google.analytics.day,search_status:"
+msgid "Not Configured"
+msgstr "Sense configurar"
+
+msgctxt "selection:google.analytics.day,search_status:"
+msgid "Imported"
+msgstr "Importat"
+
+msgctxt "selection:google.analytics.day,search_status:"
+msgid "No Final Data or Pending (previous data retained)"
+msgstr "Sense dades definitives o pendent (es conserven les anteriors)"
+
+msgctxt "field:google.analytics.day,traffic:"
+msgid "Traffic"
+msgstr "Trànsit"
+
+msgctxt "field:google.analytics.day,searches:"
+msgid "Search Queries"
+msgstr "Consultes de Search Console"
+
+msgctxt "field:google.analytics.traffic,day:"
+msgid "Day"
+msgstr "Dia"
+
+msgctxt "field:google.analytics.traffic,country:"
+msgid "Country"
+msgstr "País"
+
+msgctxt "field:google.analytics.traffic,channel:"
+msgid "Channel"
+msgstr "Canal"
+
+msgctxt "field:google.analytics.traffic,source:"
+msgid "Source"
+msgstr "Origen"
+
+msgctxt "field:google.analytics.traffic,landing:"
+msgid "Landing Page"
+msgstr "Pàgina d’entrada"
+
+msgctxt "field:google.analytics.traffic,assistant:"
+msgid "AI Assistant"
+msgstr "Assistent d’IA"
+
+msgctxt "field:google.analytics.traffic,sessions:"
+msgid "Sessions"
+msgstr "Sessions"
+
+msgctxt "field:google.analytics.search,day:"
+msgid "Day"
+msgstr "Dia"
+
+msgctxt "field:google.analytics.search,query:"
+msgid "Query"
+msgstr "Consulta"
+
+msgctxt "field:google.analytics.search,page:"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "field:google.analytics.search,device:"
+msgid "Device"
+msgstr "Dispositiu"
+
+msgctxt "field:google.analytics.comparison,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.comparison,date_from:"
+msgid "From"
+msgstr "Des del"
+
+msgctxt "field:google.analytics.comparison,date_to:"
+msgid "To"
+msgstr "Fins al"
+
+msgctxt "field:google.analytics.comparison,previous_from:"
+msgid "Compare From"
+msgstr "Compara des del"
+
+msgctxt "field:google.analytics.comparison,previous_to:"
+msgid "Compare To"
+msgstr "Compara fins al"
+
+msgctxt "field:google.analytics.comparison,name:"
+msgid "Indicator"
+msgstr "Indicador"
+
+msgctxt "field:google.analytics.comparison,previous:"
+msgid "Previous"
+msgstr "Anterior"
+
+msgctxt "field:google.analytics.comparison,value:"
+msgid "Current"
+msgstr "Actual"
+
+msgctxt "field:google.analytics.comparison,change:"
+msgid "Change"
+msgstr "Variació"
+
+msgctxt "field:google.analytics.day,ga_status:"
+msgid "GA4"
+msgstr "GA4"
+
+msgctxt "selection:google.analytics.day,ga_status:"
+msgid "Imported"
+msgstr "Importat"
+
+msgctxt "selection:google.analytics.day,ga_status:"
+msgid "No GA4 row (previous data retained)"
+msgstr "Sense dades de GA4 (es conserven les anteriors)"
+
+msgctxt "model:ir.model.button,string:button_import_history"
+msgid "Import History"
+msgstr "Importa l’històric"
+
+msgctxt "model:ir.model.button,string:button_resume"
+msgid "Resume"
+msgstr "Reprèn"
+
+msgctxt "model:ir.message,text:msg_history_dates"
+msgid "Select a start and end date before today, in order."
+msgstr "Tria dues dates anteriors a avui, en ordre."
+
+msgctxt "model:ir.message,text:msg_history_source"
+msgid "Select one active property and at least one configured source."
+msgstr "Tria una propietat activa i almenys una font configurada."
+
+msgctxt "model:ir.message,text:msg_background"
+msgid "For more than 31 days, select Run in Background."
+msgstr "Per a més de 31 dies, marca «Executa en segon pla»."
+
+msgctxt "model:google.analytics.history,name:"
+msgid "Import Log"
+msgstr "Registre d’importacions"
+
+msgctxt "model:ir.action.act_window,name:act_history"
+msgid "Import Log"
+msgstr "Registre d’importacions"
+
+msgctxt "model:ir.ui.menu,name:menu_history"
+msgid "Import Log"
+msgstr "Registre d’importacions"
+
+msgctxt "model:google.analytics.history.start,name:"
+msgid "Import History"
+msgstr "Importa l’històric"
+
+msgctxt "model:ir.action.wizard,name:act_import_history"
+msgid "Import History"
+msgstr "Importa l’històric"
+
+msgctxt "wizard_button:google.analytics.import_history,start,run:"
+msgid "Import"
+msgstr "Importa"
+
+msgctxt "wizard_button:google.analytics.import_history,start,end:"
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgctxt "field:google.analytics.history,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.history.start,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.history,date_from:"
+msgid "From"
+msgstr "Des del"
+
+msgctxt "field:google.analytics.history.start,date_from:"
+msgid "From"
+msgstr "Des del"
+
+msgctxt "field:google.analytics.history,date_to:"
+msgid "To"
+msgstr "Fins al"
+
+msgctxt "field:google.analytics.history.start,date_to:"
+msgid "To"
+msgstr "Fins al"
+
+msgctxt "field:google.analytics.history,ga:"
+msgid "Google Analytics 4"
+msgstr "Google Analytics 4"
+
+msgctxt "field:google.analytics.history.start,ga:"
+msgid "Google Analytics 4"
+msgstr "Google Analytics 4"
+
+msgctxt "field:google.analytics.history,seo:"
+msgid "Search Console"
+msgstr "Search Console"
+
+msgctxt "field:google.analytics.history.start,seo:"
+msgid "Search Console"
+msgstr "Search Console"
+
+msgctxt "field:google.analytics.history,refresh:"
+msgid "Update Existing Data"
+msgstr "Actualitza les dades existents"
+
+msgctxt "field:google.analytics.history.start,refresh:"
+msgid "Update Existing Data"
+msgstr "Actualitza les dades existents"
+
+msgctxt "field:google.analytics.history,background:"
+msgid "Run in Background"
+msgstr "Executa en segon pla"
+
+msgctxt "field:google.analytics.history.start,background:"
+msgid "Run in Background"
+msgstr "Executa en segon pla"
+
+msgctxt "field:google.analytics.history,state:"
+msgid "Status"
+msgstr "Estat"
+
+msgctxt "field:google.analytics.history,next_day:"
+msgid "Next Day"
+msgstr "Següent dia"
+
+msgctxt "field:google.analytics.history,processed:"
+msgid "Days Processed"
+msgstr "Dies processats"
+
+msgctxt "field:google.analytics.history,total:"
+msgid "Total Days"
+msgstr "Dies totals"
+
+msgctxt "field:google.analytics.history,missing_ga:"
+msgid "Days Without GA4 Data"
+msgstr "Dies sense dades de GA4"
+
+msgctxt "field:google.analytics.history,missing_seo:"
+msgid "Days Without Search Console Data"
+msgstr "Dies sense dades de Search Console"
+
+msgctxt "selection:google.analytics.history,state:"
+msgid "Queued"
+msgstr "En cua"
+
+msgctxt "selection:google.analytics.history,state:"
+msgid "GA4 Error"
+msgstr "Error de GA4"
+
+msgctxt "selection:google.analytics.history,state:"
+msgid "Search Console Error"
+msgstr "Error de Search Console"
+
+msgctxt "selection:google.analytics.history,state:"
+msgid "Inactive Property"
+msgstr "Propietat inactiva"
+
+msgctxt "selection:google.analytics.history,state:"
+msgid "Completed"
+msgstr "Completada"
+
+msgctxt "selection:google.analytics.day,ga_status:"
+msgid "Not Imported"
+msgstr "Sense importar"
+
+msgctxt "selection:google.analytics.day,search_status:"
+msgid "Not Imported"
+msgstr "Sense importar"
+
+msgctxt "model:ir.ui.menu,name:menu_settings"
+msgid "Configuration"
+msgstr "Configuració"
+
+msgctxt "model:ir.ui.menu,name:menu_imports"
+msgid "Imports"
+msgstr "Importacions"
+
+msgctxt "model:ir.ui.menu,name:menu_web"
+msgid "Web Analytics"
+msgstr "Analítica web"
+
+msgctxt "model:ir.ui.menu,name:menu_seo"
+msgid "Search Console"
+msgstr "Search Console"
+
+msgctxt "model:ir.ui.menu,name:menu_reports"
+msgid "Reports"
+msgstr "Informes"
+
+msgctxt "model:ir.ui.menu,name:menu_import_history"
+msgid "Import History"
+msgstr "Importa l’històric"
+
+msgctxt "model:google.analytics.landing,name:"
+msgid "Landing Pages"
+msgstr "Pàgines d’entrada"
+
+msgctxt "model:ir.ui.menu,name:menu_landing"
+msgid "Landing Pages"
+msgstr "Pàgines d’entrada"
+
+msgctxt "model:ir.action.act_window,name:act_landing"
+msgid "Landing Pages"
+msgstr "Pàgines d’entrada"
+
+msgctxt "field:google.analytics.landing,date:"
+msgid "Date"
+msgstr "Data"
+
+msgctxt "field:google.analytics.landing,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.landing,landing:"
+msgid "Landing Page"
+msgstr "Pàgina d’entrada"
+
+msgctxt "field:google.analytics.landing,sessions:"
+msgid "Sessions"
+msgstr "Sessions"
+
+msgctxt "model:google.analytics.conversion,name:"
+msgid "Conversions"
+msgstr "Conversions"
+
+msgctxt "model:ir.ui.menu,name:menu_conversion"
+msgid "Conversions"
+msgstr "Conversions"
+
+msgctxt "model:ir.action.act_window,name:act_conversion"
+msgid "Conversions"
+msgstr "Conversions"
+
+msgctxt "field:google.analytics.conversion,date:"
+msgid "Date"
+msgstr "Data"
+
+msgctxt "field:google.analytics.conversion,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.conversion,generate_lead:"
+msgid "GA4 Leads"
+msgstr "Contactes de GA4"
+
+msgctxt "field:google.analytics.conversion,request_demo:"
+msgid "Demo Requests"
+msgstr "Sol·licituds de demostració"
+
+msgctxt "field:google.analytics.conversion,request_erp_guide:"
+msgid "Guide Requests"
+msgstr "Sol·licituds de guia"
+
+msgctxt "field:google.analytics.conversion,download_erp_guide:"
+msgid "Guide Downloads"
+msgstr "Descàrregues de guia"
+
+msgctxt "model:google.analytics.assistant,name:"
+msgid "AI Traffic"
+msgstr "Trànsit d’IA"
+
+msgctxt "model:ir.ui.menu,name:menu_assistant"
+msgid "AI Traffic"
+msgstr "Trànsit d’IA"
+
+msgctxt "model:ir.action.act_window,name:act_assistant"
+msgid "AI Traffic"
+msgstr "Trànsit d’IA"
+
+msgctxt "field:google.analytics.assistant,date:"
+msgid "Date"
+msgstr "Data"
+
+msgctxt "field:google.analytics.assistant,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.assistant,assistant:"
+msgid "AI Assistant"
+msgstr "Assistent d’IA"
+
+msgctxt "field:google.analytics.assistant,sessions:"
+msgid "Sessions"
+msgstr "Sessions"
+
+msgctxt "model:google.analytics.page,name:"
+msgid "Pages"
+msgstr "Pàgines"
+
+msgctxt "model:ir.ui.menu,name:menu_page"
+msgid "Pages"
+msgstr "Pàgines"
+
+msgctxt "model:ir.action.act_window,name:act_page"
+msgid "Pages"
+msgstr "Pàgines"
+
+msgctxt "field:google.analytics.page,date:"
+msgid "Date"
+msgstr "Data"
+
+msgctxt "field:google.analytics.page,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.page,page:"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "field:google.analytics.page,clicks:"
+msgid "Clicks"
+msgstr "Clics"
+
+msgctxt "field:google.analytics.page,impressions:"
+msgid "Impressions"
+msgstr "Impressions"
+
+msgctxt "field:google.analytics.page,ctr:"
+msgid "CTR (%)"
+msgstr "CTR (%)"
+
+msgctxt "field:google.analytics.page,position:"
+msgid "Position"
+msgstr "Posició mitjana"
+
+msgctxt "model:google.analytics.ranking,name:"
+msgid "Rankings"
+msgstr "Posicionament"
+
+msgctxt "model:ir.ui.menu,name:menu_ranking"
+msgid "Rankings"
+msgstr "Posicionament"
+
+msgctxt "model:ir.action.act_window,name:act_ranking"
+msgid "Rankings"
+msgstr "Posicionament"
+
+msgctxt "field:google.analytics.ranking,date:"
+msgid "Date"
+msgstr "Data"
+
+msgctxt "field:google.analytics.ranking,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.ranking,query:"
+msgid "Query"
+msgstr "Consulta"
+
+msgctxt "field:google.analytics.ranking,position:"
+msgid "Position"
+msgstr "Posició mitjana"
+
+msgctxt "field:google.analytics.ranking,clicks:"
+msgid "Clicks"
+msgstr "Clics"
+
+msgctxt "field:google.analytics.ranking,impressions:"
+msgid "Impressions"
+msgstr "Impressions"
+
+msgctxt "field:google.analytics.ranking,ctr:"
+msgid "CTR (%)"
+msgstr "CTR (%)"
+
+msgctxt "model:google.analytics.month,name:"
+msgid "Monthly Reports"
+msgstr "Mensuals"
+
+msgctxt "model:ir.ui.menu,name:menu_month"
+msgid "Monthly Reports"
+msgstr "Mensuals"
+
+msgctxt "model:ir.action.act_window,name:act_month"
+msgid "Monthly Reports"
+msgstr "Mensuals"
+
+msgctxt "field:google.analytics.month,date:"
+msgid "Month"
+msgstr "Mes"
+
+msgctxt "field:google.analytics.month,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.month,ga_days:"
+msgid "GA4 Days"
+msgstr "Dies amb GA4"
+
+msgctxt "field:google.analytics.month,sessions:"
+msgid "Sessions"
+msgstr "Sessions"
+
+msgctxt "field:google.analytics.month,views:"
+msgid "Page Views"
+msgstr "Visualitzacions"
+
+msgctxt "field:google.analytics.month,ai:"
+msgid "AI Sessions"
+msgstr "Sessions d’IA"
+
+msgctxt "field:google.analytics.month,generate_lead:"
+msgid "GA4 Leads"
+msgstr "Contactes de GA4"
+
+msgctxt "field:google.analytics.month,seo_days:"
+msgid "Search Console Days"
+msgstr "Dies amb Search Console"
+
+msgctxt "field:google.analytics.month,clicks:"
+msgid "Clicks"
+msgstr "Clics"
+
+msgctxt "field:google.analytics.month,impressions:"
+msgid "Impressions"
+msgstr "Impressions"
+
+msgctxt "field:google.analytics.month,ctr:"
+msgid "CTR (%)"
+msgstr "CTR (%)"
+
+msgctxt "field:google.analytics.month,position:"
+msgid "Position"
+msgstr "Posició mitjana"
+
+msgctxt "model:google.analytics.event,name:"
+msgid "Event"
+msgstr "Esdeveniment"
+
+msgctxt "model:ir.ui.menu,name:menu_event"
+msgid "Events"
+msgstr "Esdeveniments"
+
+msgctxt "model:ir.action.act_window,name:act_event"
+msgid "Events"
+msgstr "Esdeveniments"
+
+msgctxt "field:google.analytics.event,category:"
+msgid "Category"
+msgstr "Categoria"
+
+msgctxt "field:google.analytics.event,key_event:"
+msgid "GA4 Key Event"
+msgstr "Esdeveniment clau de GA4"
+
+msgctxt "field:google.analytics.event,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.event,name:"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "model:google.analytics.source,name:"
+msgid "Traffic Source"
+msgstr "Font de trànsit"
+
+msgctxt "model:ir.ui.menu,name:menu_source"
+msgid "Traffic Sources"
+msgstr "Fonts de trànsit"
+
+msgctxt "model:ir.action.act_window,name:act_source"
+msgid "Traffic Sources"
+msgstr "Fonts de trànsit"
+
+msgctxt "field:google.analytics.source,assistant:"
+msgid "AI Assistant"
+msgstr "Assistent d’IA"
+
+msgctxt "field:google.analytics.source,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.source,name:"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "model:google.analytics.market,name:"
+msgid "Market"
+msgstr "Mercat"
+
+msgctxt "model:ir.ui.menu,name:menu_market"
+msgid "Markets"
+msgstr "Mercats"
+
+msgctxt "model:ir.action.act_window,name:act_market"
+msgid "Markets"
+msgstr "Mercats"
+
+msgctxt "field:google.analytics.market,country:"
+msgid "Country"
+msgstr "País"
+
+msgctxt "field:google.analytics.market,region:"
+msgid "Region"
+msgstr "Regió"
+
+msgctxt "field:google.analytics.market,track:"
+msgid "Include in Reports"
+msgstr "Inclou als informes"
+
+msgctxt "field:google.analytics.market,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.market,name:"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "model:google.analytics.domain,name:"
+msgid "Domain"
+msgstr "Domini"
+
+msgctxt "model:ir.ui.menu,name:menu_domain"
+msgid "Domains"
+msgstr "Dominis"
+
+msgctxt "model:ir.action.act_window,name:act_domain"
+msgid "Domains"
+msgstr "Dominis"
+
+msgctxt "field:google.analytics.domain,test:"
+msgid "Test Domain"
+msgstr "Domini de proves"
+
+msgctxt "field:google.analytics.domain,property:"
+msgid "Property"
+msgstr "Propietat"
+
+msgctxt "field:google.analytics.domain,name:"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "model:google.analytics.event.count,name:"
+msgid "Daily Event"
+msgstr "Esdeveniment diari"
+
+msgctxt "model:ir.ui.menu,name:menu_event_count"
+msgid "Daily Events"
+msgstr "Esdeveniments diaris"
+
+msgctxt "model:ir.action.act_window,name:act_event_count"
+msgid "Daily Events"
+msgstr "Esdeveniments diaris"
+
+msgctxt "field:google.analytics.event.count,day:"
+msgid "Day"
+msgstr "Dia"
+
+msgctxt "field:google.analytics.event.count,event:"
+msgid "Event"
+msgstr "Esdeveniment"
+
+msgctxt "field:google.analytics.event.count,count:"
+msgid "Event Count"
+msgstr "Recompte"
+
+msgctxt "field:google.analytics.day,events:"
+msgid "Events"
+msgstr "Esdeveniments"
+
+msgctxt "field:google.analytics.traffic,region:"
+msgid "Region"
+msgstr "Regió"
+
+msgctxt "field:google.analytics.property,search_country:"
+msgid "Search Country (ISO alpha-3)"
+msgstr "País de Search Console (ISO de 3 lletres)"
+
+msgctxt "field:google.analytics.property,key_status:"
+msgid "GA4 Key Events"
+msgstr "Esdeveniments clau de GA4"
+
+msgctxt "selection:google.analytics.property,key_status:"
+msgid "Not Imported"
+msgstr "Sense importar"
+
+msgctxt "selection:google.analytics.property,key_status:"
+msgid "Pending"
+msgstr "Pendent"
+
+msgctxt "selection:google.analytics.property,key_status:"
+msgid "Imported"
+msgstr "Importat"

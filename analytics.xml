@@ -1,0 +1,175 @@
+<?xml version="1.0"?>
+<tryton>
+    <data>
+        <record model="res.group" id="group_admin">
+            <field name="name">Google Analytics Administration</field>
+        </record>
+        <menuitem id="menu_analytics" name="Google Analytics" parent="marketing.menu_marketing"/>
+        <menuitem id="menu_settings" name="Configuration" parent="menu_analytics" sequence="10"/>
+        <menuitem id="menu_imports" name="Imports" parent="menu_analytics" sequence="20"/>
+        <menuitem id="menu_web" name="Web Analytics" parent="menu_analytics" sequence="30"/>
+        <menuitem id="menu_seo" name="Search Console" parent="menu_analytics" sequence="40"/>
+        <menuitem id="menu_reports" name="Reports" parent="menu_analytics" sequence="50"/>
+        <record model="ir.model.button" id="button_import">
+            <field name="model">google.analytics.property</field>
+            <field name="name">import_week</field>
+            <field name="string">Import Week</field>
+        </record>
+        <record model="ir.message" id="msg_unique">
+            <field name="text">This record already exists.</field>
+        </record>
+        <record model="ir.message" id="msg_invalid">
+            <field name="text">Check the numeric GA4 ID, public hostname, Search Console site and completed Sunday.</field>
+        </record>
+        <record model="ir.message" id="msg_history">
+            <field name="text">Create a new property to change the source of historical data.</field>
+        </record>
+        <record model="ir.ui.view" id="week_list">
+            <field name="model">google.analytics.week</field>
+            <field name="type">tree</field>
+            <field name="name">week_list</field>
+        </record>
+        <record model="ir.ui.view" id="week_form">
+            <field name="model">google.analytics.week</field>
+            <field name="type">form</field>
+            <field name="name">week_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_week">
+            <field name="name">Weekly Reports</field>
+            <field name="res_model">google.analytics.week</field>
+        </record>
+        <menuitem id="menu_week" parent="menu_reports" action="act_week" sequence="20"/>
+        <record model="ir.model.access" id="access_week_base">
+            <field name="model">google.analytics.week</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_week_reader">
+            <field name="model">google.analytics.week</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_week_admin">
+            <field name="model">google.analytics.week</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_week">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.week</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_week">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_week"/>
+        </record>
+        <record model="ir.ui.view" id="property_list">
+            <field name="model">google.analytics.property</field>
+            <field name="type">tree</field>
+            <field name="name">property_list</field>
+        </record>
+        <record model="ir.ui.view" id="property_form">
+            <field name="model">google.analytics.property</field>
+            <field name="type">form</field>
+            <field name="name">property_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_property">
+            <field name="name">Properties</field>
+            <field name="res_model">google.analytics.property</field>
+        </record>
+        <menuitem id="menu_property" parent="menu_settings" action="act_property" sequence="20"/>
+        <record model="ir.model.access" id="access_property_base">
+            <field name="model">google.analytics.property</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_property_reader">
+            <field name="model">google.analytics.property</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_property_admin">
+            <field name="model">google.analytics.property</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_delete" eval="True"/>
+        </record>
+        <record model="ir.rule.group" id="rules_property">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.property</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_property">
+            <field name="domain" eval="[('company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_property"/>
+        </record>
+        <record model="ir.ui.view" id="metric_list">
+            <field name="model">google.analytics.metric</field>
+            <field name="type">tree</field>
+            <field name="name">metric_list</field>
+        </record>
+        <record model="ir.ui.view" id="metric_form">
+            <field name="model">google.analytics.metric</field>
+            <field name="type">form</field>
+            <field name="name">metric_form</field>
+        </record>
+        <record model="ir.model.access" id="access_metric_base">
+            <field name="model">google.analytics.metric</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_metric_reader">
+            <field name="model">google.analytics.metric</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_metric_admin">
+            <field name="model">google.analytics.metric</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_metric">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.metric</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_metric">
+            <field name="domain" eval="[('week.property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_metric"/>
+        </record>
+    </data>
+    <data noupdate="1">
+        <record model="ir.cron" id="cron_import">
+            <field name="method">google.analytics.property|import_scheduled</field>
+            <field name="interval_number" eval="1"/>
+            <field name="interval_type">weeks</field>
+            <field name="weekday" ref="ir.Monday"/>
+            <field name="hour" eval="9"/>
+            <field name="minute" eval="0"/>
+            <field name="active" eval="False"/>
+        </record>
+    </data>
+</tryton>

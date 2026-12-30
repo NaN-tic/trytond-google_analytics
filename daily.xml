@@ -1,0 +1,222 @@
+<?xml version="1.0"?>
+<tryton>
+    <data>
+        <record model="ir.model.button" id="button_import_days">
+            <field name="model">google.analytics.property</field>
+            <field name="name">import_days</field>
+            <field name="string">Import Days</field>
+        </record>
+        <record model="ir.model.button" id="button_compare">
+            <field name="model">google.analytics.property</field>
+            <field name="name">compare</field>
+            <field name="string">Compare Periods</field>
+        </record>
+        <record model="ir.message" id="msg_range">
+            <field name="text">Select completed dates in order, up to %(limit)s days.</field>
+        </record>
+        <record model="ir.message" id="msg_compare">
+            <field name="text">Could not compare GA4 periods. Check access and dates.</field>
+        </record>
+        <record model="ir.message" id="msg_search_compare">
+            <field name="text">Search Console unavailable. Try earlier dates.</field>
+        </record>
+        <record model="ir.ui.view" id="day_list">
+            <field name="model">google.analytics.day</field>
+            <field name="type">tree</field>
+            <field name="name">day_list</field>
+        </record>
+        <record model="ir.ui.view" id="day_form">
+            <field name="model">google.analytics.day</field>
+            <field name="type">form</field>
+            <field name="name">day_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_day">
+            <field name="name">Daily History</field>
+            <field name="res_model">google.analytics.day</field>
+        </record>
+        <menuitem id="menu_day" parent="menu_web" action="act_day" sequence="10"/>
+        <record model="ir.model.access" id="access_day_base">
+            <field name="model">google.analytics.day</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_day_reader">
+            <field name="model">google.analytics.day</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_day_admin">
+            <field name="model">google.analytics.day</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_day">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.day</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_day">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_day"/>
+        </record>
+        <record model="ir.ui.view" id="traffic_list">
+            <field name="model">google.analytics.traffic</field>
+            <field name="type">tree</field>
+            <field name="name">traffic_list</field>
+        </record>
+        <record model="ir.ui.view" id="traffic_form">
+            <field name="model">google.analytics.traffic</field>
+            <field name="type">form</field>
+            <field name="name">traffic_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_traffic">
+            <field name="name">Traffic</field>
+            <field name="res_model">google.analytics.traffic</field>
+        </record>
+        <menuitem id="menu_traffic" parent="menu_web" action="act_traffic" sequence="20"/>
+        <record model="ir.model.access" id="access_traffic_base">
+            <field name="model">google.analytics.traffic</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_traffic_reader">
+            <field name="model">google.analytics.traffic</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_traffic_admin">
+            <field name="model">google.analytics.traffic</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_traffic">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.traffic</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_traffic">
+            <field name="domain" eval="[('day.property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_traffic"/>
+        </record>
+        <record model="ir.ui.view" id="search_list">
+            <field name="model">google.analytics.search</field>
+            <field name="type">tree</field>
+            <field name="name">search_list</field>
+        </record>
+        <record model="ir.ui.view" id="search_form">
+            <field name="model">google.analytics.search</field>
+            <field name="type">form</field>
+            <field name="name">search_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_search">
+            <field name="name">Search Queries</field>
+            <field name="res_model">google.analytics.search</field>
+        </record>
+        <menuitem id="menu_search" parent="menu_seo" action="act_search" sequence="10"/>
+        <record model="ir.model.access" id="access_search_base">
+            <field name="model">google.analytics.search</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_search_reader">
+            <field name="model">google.analytics.search</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_search_admin">
+            <field name="model">google.analytics.search</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_search">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.search</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_search">
+            <field name="domain" eval="[('day.property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_search"/>
+        </record>
+        <record model="ir.ui.view" id="comparison_list">
+            <field name="model">google.analytics.comparison</field>
+            <field name="type">tree</field>
+            <field name="name">comparison_list</field>
+        </record>
+        <record model="ir.ui.view" id="comparison_form">
+            <field name="model">google.analytics.comparison</field>
+            <field name="type">form</field>
+            <field name="name">comparison_form</field>
+        </record>
+        <record model="ir.action.act_window" id="act_comparison">
+            <field name="name">Last Comparison</field>
+            <field name="res_model">google.analytics.comparison</field>
+        </record>
+        <menuitem id="menu_comparison" parent="menu_reports" action="act_comparison" sequence="10"/>
+        <record model="ir.model.access" id="access_comparison_base">
+            <field name="model">google.analytics.comparison</field>
+            <field name="perm_read" eval="False"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_comparison_reader">
+            <field name="model">google.analytics.comparison</field>
+            <field name="group" ref="marketing.group_marketing"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.model.access" id="access_comparison_admin">
+            <field name="model">google.analytics.comparison</field>
+            <field name="group" ref="group_admin"/>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_delete" eval="False"/>
+        </record>
+        <record model="ir.rule.group" id="rules_comparison">
+            <field name="name">User in companies</field>
+            <field name="model">google.analytics.comparison</field>
+            <field name="global_p" eval="True"/>
+        </record>
+        <record model="ir.rule" id="rule_comparison">
+            <field name="domain" eval="[('property.company', 'in', Eval('companies', []))]" pyson="1"/>
+            <field name="rule_group" ref="rules_comparison"/>
+        </record>
+    </data>
+    <data noupdate="1">
+        <record model="ir.cron" id="cron_daily">
+            <field name="method">google.analytics.property|import_daily</field>
+            <field name="interval_number" eval="1"/>
+            <field name="interval_type">days</field>
+            <field name="hour" eval="8"/>
+            <field name="minute" eval="0"/>
+            <field name="active" eval="False"/>
+        </record>
+    </data>
+</tryton>

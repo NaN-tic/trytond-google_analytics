@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<form>
+    <label name="date"/>
+    <field name="date"/>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="landing"/>
+    <field name="landing"/>
+    <label name="sessions"/>
+    <field name="sessions"/>
+</form>

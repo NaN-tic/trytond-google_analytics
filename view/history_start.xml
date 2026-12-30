@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<form>
+    <label name="property"/>
+    <field name="property" colspan="3"/>
+    <label name="date_from"/>
+    <field name="date_from"/>
+    <label name="date_to"/>
+    <field name="date_to"/>
+    <label name="ga"/>
+    <field name="ga"/>
+    <label name="seo"/>
+    <field name="seo"/>
+    <label name="refresh"/>
+    <field name="refresh"/>
+    <label name="background"/>
+    <field name="background"/>
+</form>

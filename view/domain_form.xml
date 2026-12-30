@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<form>
+    <label name="property"/>
+    <field name="property"/>
+    <label name="name"/>
+    <field name="name"/>
+    <label name="test"/>
+    <field name="test"/>
+</form>

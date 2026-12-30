@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<form>
+    <label name="name"/>
+    <field name="name"/>
+    <label name="company"/>
+    <field name="company"/>
+    <label name="use_search"/>
+    <field name="use_search"/>
+    <label name="status"/>
+    <field name="status"/>
+    <label name="redirect_uri"/>
+    <field name="redirect_uri" colspan="3"/>
+    <label name="client_id"/>
+    <field name="client_id" colspan="3"/>
+    <label name="email"/>
+    <field name="email" colspan="3"/>
+    <button name="connect"/>
+    <button name="refresh"/>
+    <button name="select_property"/>
+    <button name="revoke"/>
+    <separator name="properties" colspan="4"/>
+    <field name="properties" colspan="4"/>
+</form>
